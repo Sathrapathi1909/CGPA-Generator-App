@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the CGPACRAFT 1.0
+---------------------------------------------------
+
+app_name - 						CGPACRAFT
+app_alias - 					cgpacraft
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Tamil Nadu
+app_author_country - 			India
+app_password - 					LGu0CJjhhS8b
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Tuesday 3rd of February 2026 05:15:33 AM
+
+https://webintoapp.com
+---------------------------------------------------
+

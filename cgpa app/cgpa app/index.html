@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  🎓 CGPA Calculator
+  <button id="darkToggle">🌙</button>
+</header>
+
+<div class="container" id="captureArea">
+
+  <div class="card">
+    <h3>Add Subject</h3>
+    <input type="text" id="subjectName" placeholder="Subject Name" />
+    
+    <select id="grade">
+      <option value="10">O</option>
+      <option value="9">A+</option>
+      <option value="8">A</option>
+      <option value="7">B+</option>
+      <option value="6">B</option>
+      <option value="5">C</option>
+      <option value="0">U / RA</option>
+    </select>
+
+    <input type="number" id="credits" placeholder="Credits" />
+    <button class="primary" onclick="addSubject()">Add Subject</button>
+  </div>
+
+  <div class="card">
+    <h3>Current Semester</h3>
+    <div id="subjectList"></div>
+    <button class="success" onclick="saveSemester()">Save Semester</button>
+  </div>
+
+  <div class="card">
+    <h3>All Semesters</h3>
+    <div id="semesterList"></div>
+    <div class="result" id="cgpaResult"></div>
+    <button class="primary" onclick="downloadResult()">Download Result</button>
+  </div>
+
+</div>
+
+<!-- Library for image download -->
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
